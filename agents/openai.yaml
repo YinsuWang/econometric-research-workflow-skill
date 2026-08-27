@@ -1,0 +1,7 @@
+interface:
+  display_name: "Econometric Research Workflow"
+  short_description: "Auditable DID, IV and mechanism workflows"
+  default_prompt: "Use $econometric-research-workflow to audit and run an auditable econometric research workflow."
+
+policy:
+  allow_implicit_invocation: true
